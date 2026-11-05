@@ -5,7 +5,7 @@ Uploaders: Alf Gaida <agaida@siduction.org>,
            ChangZhuo Chen (陳昌倬) <czchen@debian.org>,
            Andrew Lee (李健秋) <ajqlee@debian.org>
 Section: x11
-Build-Depends: debhelper-compat (= 13),
+Build-Depends: debhelper-compat (= 14),
                layer-shell-qt,
                libasound2-dev,
                libdbusmenu-lxqt0-dev (>= 0.5.0),
@@ -48,7 +48,7 @@ Homepage: https://github.com/lxqt/lxqt-panel
 
 Package: lxqt-panel
 Architecture: any
-Depends: layer-shell-qt, lxqt-policykit, ${misc:Depends}, ${shlibs:Depends}
+Depends: layer-shell-qt, lxqt-policykit
 Recommends: lxqt-about,
             lxqt-config,
             lxqt-notificationd,
@@ -68,7 +68,7 @@ Package: lxqt-panel-l10n
 Architecture: all
 Multi-Arch: foreign
 Section: localization
-Depends: qt6-translations-l10n, ${misc:Depends}
+Depends: qt6-translations-l10n
 Description: Language package for lxqt-panel
  The l10n files for lxqt-panel.
  .
