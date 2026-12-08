@@ -6,6 +6,12 @@ lxqt-panel (2.5.0-0ubuntu1) tenacious; urgency=medium
 
  -- Simon Quigley <tsimonq2@debian.org>  Wed, 04 Nov 2026 21:46:33 -0600
 
+lxqt-panel (2.4.1-0ubuntu2) stonking; urgency=medium
+
+  * No-change rebuild for Qt 6.11.2 private ABI.
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 10 Sep 2026 11:32:47 +0200
+
 lxqt-panel (2.4.1-0ubuntu1) stonking; urgency=medium
 
   * New upstream release.
